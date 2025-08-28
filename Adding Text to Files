@@ -1,0 +1,9 @@
+using touch command we create files
+
+tocuh filename / filename.js / filenae.html
+
+
+after creating the file  we do echo  to add text
+
+echo  _the text you want_ > _filename_ [this will overide]
+echo _the text you want_ >> _filename_ [this will add in bottom of the file]

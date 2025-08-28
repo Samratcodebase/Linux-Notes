@@ -1,0 +1,10 @@
+cp -> cp   source_file   targetfile
+mv ->  mv source_file   destination  [mv file.txt  myfile.txt] keeping  the file in same dir it will change the name of the file
+rm -> rm  -r  dir_name 
+rm -> rm file name [no need of -r for a file]
+rmdir -> rmdir dir_name
+mkdir -> to create a directory
+chown
+chgrp
+
+

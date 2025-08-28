@@ -1,0 +1,12 @@
+searches text using patterns (strings or regex) and outputs matching lines.
+
+
+grep "error" logfile.txt  ->Search a word in a file
+grep -c "error" logfile.text -> count the matching keyword
+grep -i "Error" logfile.txt -> Search a word and ignore case sensitive
+
+grep -n "errot" logfile.txt -> Display the matched lines and their ling numbers
+
+grep -v "error" logfile.txt -> seach and display everything expect the keyword
+
+grep -i "error|success" logfile.txt -> search and display two or more keyword

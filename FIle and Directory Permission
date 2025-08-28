@@ -1,0 +1,59 @@
+-rwxr-xr-x -> 10 char string  
+
+           1st character → File type
+                     - → regular file
+
+                     d → directory
+
+                     l → symbolic link
+
+                     c → character device
+
+                     b → block device
+                     
+ rwx   rwx     rwx
+user  group  other
+
+r = read (view file / list dir)
+
+w = write (modify file / add/remove in dir)
+
+x = execute (run file / enter dir)
+
+- = no permission
+
+
+how to change permission of the group:-
+chmod group_name  "+" add the permission "-" to remove the premisson then permisson name
+
+u -> for user 
+g -> for group
+o -> for other
+a-> for all groups
+
++ → add permission
+
+- → remove permission
+
+= → set exact permission (overwrites previous ones)
+[this "=" operator will overwrites the previous values like if i do chmod u=rx it will set the permission to read and execute 
+other permissions will be removed the write one  chmod a=[space]  filename meanes remove all the permission  ]
+
+chmod u-r filename
+[remove read permission from user ]
+
+chmod u+r filename 
+[add the read permission to user]
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,19 @@
+tee command 
+
+used to  read and save any content to a file
+
+echo _the_text_content_  | tee  _filename_
+
+print and save it in the file
+
+Key Options:-
+tee filename → overwrite file.
+
+tee -a filename → append to file (doesn’t overwrite).
+
+
+
+adding content to multiple file
+
+echo "log entry" | tee file1.txt file2.txt
+

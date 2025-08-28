@@ -1,0 +1,12 @@
+There are 2 Owners of a file or Directory
+     user and group
+     
+
+Command to change file owership
+  chowm and chgrp
+       chown changes the ownership of a file
+       chgrp changes the group ownership of a file
+       
+       
+       
+       [need to explore]

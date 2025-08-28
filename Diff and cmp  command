@@ -1,0 +1,38 @@
+diff and cmp 
+
+diff [line by line]
+com [Byte by Byte]
+
+
+
+🔹 diff
+
+Compares text files line by line.
+
+Shows actual differences + how to make files identical.
+
+Common in code reviews, configs, version control.
+
+Example:diff file1 file2
+
+
+
+
+🔹 cmp
+
+Compares files byte by byte.
+
+Reports only the first difference (or none).
+
+Useful for binary files / quick equality check.
+
+Example: cmp file1 file2
+
+
+
+
+Key difference:
+
+diff = detailed differences (text-focused).
+
+cmp = quick check (binary-focused).

@@ -1,0 +1,31 @@
+cd =>> change directory
+
+Command	      Meaning
+cd	          Go to your home directory
+cd ..	      Go back 1 level
+cd ../..	  Go back 2 levels
+cd /	      Go to the root directory
+cd ~	      Go to the home directory
+cd -	      Go to the previous directory
+
+
+pwd ==> current directory
+
+
+
+ls -- list directory contents [can use  ls option combainely]
+
+Option	          Description
+-l	              Long listing format (shows permissions, owner, size, etc.)
+-a	              Show all files, including hidden files (those starting with .)  (files starting with . is hidden file) do ls -a 
+-h	              Human-readable file sizes (used with -l, e.g., -lh)
+-R	              Recursively list all subdirectories
+-t	              Sort by modification time, newest first
+-S	              Sort by file size, largest first
+-r	              Reverse the order of the sort
+-d	              Show information about the directory itself, not its contents
+--color	          Enables colored output (may be on by default)
+
+
+
+

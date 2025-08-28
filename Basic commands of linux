@@ -1,0 +1,11 @@
+Commands                    What it does
+ls	                        List files and directories
+cd <dir>	                Change directory
+pwd	                        Show current directory (Print Working Directory)
+mkdir <dir>	                Make new directory
+touch <file>                Create a new empty file
+rm <file>	                Delete a file
+rm -r <dir>	                Delete a directory and its contents
+cp <src> <dst>	            Copy a file or directory       need to use -r or -R to copy directory [cp -r <src> <dst>	]
+mv <src> <dst>	            Move or rename a file or directory
+cat <file>	                contents of a file

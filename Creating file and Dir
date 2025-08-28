@@ -1,0 +1,15 @@
+Creating Files:-
+touch <filename>    exp=[ touch index.js , touch index.txt]
+
+copy files:-
+cp <sourc> <destination>  if the destination is not there it will create a destination 
+
+
+Creating Dir:-
+
+mkdir <name of folder>
+
+Copying directory:- to copy a directory on linux 
+ 
+we have to execute the cp command with the "-R" or "-r" cp -R <source> <destination_folder>  
+if there is no destination folder it will create one 

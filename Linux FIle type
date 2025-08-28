@@ -1,0 +1,19 @@
+Linx File Types :
+
+
+File symbol         Meaning 
+ 
+  -                 Regular File
+ 
+  d                 Directory
+ 
+  l                 Link   [ Type of link: soft link and hard link]
+  
+  c                 Special File or Device File
+ 
+  s                 socket 
+  
+  p                 Named pipe
+  
+  b                 Block device
+

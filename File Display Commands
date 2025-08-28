@@ -1,0 +1,12 @@
+cat -> cat file_name [to read the content of a file in one go]
+
+more -> more file_name [1 page at a time]
+
+less -> less filename [one line at a time]
+
+head ->  head 2 file_name [ number of line want to see from head]
+
+tail-> tail 2 file_name [number of line want to see from tail]
+ 
+
+

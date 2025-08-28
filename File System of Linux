@@ -1,0 +1,30 @@
+ext4:-	Most common Linux filesystem. Fast, reliable, and supports journaling. Default for many distros (Ubuntu, Parrot, Debian, etc.).
+
+ext3:- 	Older than ext4. Also uses journaling, but slower and less efficient.
+
+ext2:-	No journaling. Older, faster for flash drives, but riskier on power loss
+
+xfs:-	High-performance journaling FS. Good for large files and servers (used in RHEL/CentOS).
+
+btrfs:-	Modern FS with advanced features (snapshots, compression, RAID). Still under active development.
+
+f2fs	Designed for flash memory like SSDs and phones.
+
+vfat / FAT32:-	Used for USB drives and cross-platform compatibility (Windows, Linux). No permissions, no journaling.
+
+exFAT:-	Better than FAT32 for large files (over 4GB). Used on USB drives and SD cards. Supported in Linux with the right tools.
+
+ntfs:-	Windows native filesystem. Linux can read/write with ntfs-3g.
+
+iso9660:-	Used for CD/DVD images (ISO files). Read-only.
+
+
+
+
+
+
+
+
+
+
+
